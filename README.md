@@ -87,7 +87,7 @@ Full diagram and design principles: [docs/architecture.md](docs/architecture.md)
 
 ## Results
 
-> Filled in from a live deployment; raw reports are in [`docs/evidence`](docs/evidence).
+> Status: Built and tested in Continuous integration (CI); live deployment and measurements in progress.
 
 | Measure | Result |
 |---------|--------|

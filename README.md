@@ -6,6 +6,27 @@
 ![AWS](https://img.shields.io/badge/AWS-GuardDuty%20%7C%20Security%20Hub%20%7C%20Config%20%7C%20CloudTrail-FF9900?logo=amazonwebservices)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
+**AWS services used**
+
+<table>
+  <tr>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/guardduty.svg" width="40" height="40" alt="GuardDuty"><br><sub>GuardDuty</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/security-hub.svg" width="40" height="40" alt="Security Hub"><br><sub>Security Hub</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/config.svg" width="40" height="40" alt="Config"><br><sub>Config</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudtrail.svg" width="40" height="40" alt="CloudTrail"><br><sub>CloudTrail</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/eventbridge.svg" width="40" height="40" alt="EventBridge"><br><sub>EventBridge</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/lambda.svg" width="40" height="40" alt="Lambda"><br><sub>Lambda</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/sqs.svg" width="40" height="40" alt="SQS"><br><sub>SQS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/sns.svg" width="40" height="40" alt="SNS"><br><sub>SNS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/s3.svg" width="40" height="40" alt="S3"><br><sub>S3</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/kms.svg" width="40" height="40" alt="KMS"><br><sub>KMS</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudwatch.svg" width="40" height="40" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
+    <td align="center" width="96"><img src="docs/assets/aws-icons/iam.svg" width="40" height="40" alt="IAM"><br><sub>IAM</sub></td>
+  </tr>
+</table>
+
 **Roles this project supports:** Cloud Security Engineer · Security Engineer · Cloud Engineer · Solutions Architect
 
 ## In plain terms (2-minute read)

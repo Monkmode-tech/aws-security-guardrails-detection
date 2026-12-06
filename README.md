@@ -87,22 +87,7 @@ event-driven auto-remediation:
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    ct["CloudTrail"] --> cwl["CloudWatch Logs"] --> mf["14 CIS detections"] --> sns["SNS<br/>critical / changes"]
-    ct --> eb{{"EventBridge"}}
-    gd["GuardDuty"] --> eb
-    sh["Security Hub<br/>FSBP + CIS"] --> eb
-    cfg["AWS Config"] --> sh
-    aa["Access Analyzer"] --> eb
-    eb --> r1["Revoke open ports"]
-    eb --> r2["Re-block public S3"]
-    eb --> r3["Quarantine EC2"]
-    eb --> sns
-    r1 --> sns
-    r2 --> sns
-    r3 --> sns
-```
+![AWS security guardrails architecture: detection and auto-remediation](docs/images/architecture.drawio.svg)
 
 Full diagram and design principles: [docs/architecture.md](docs/architecture.md)
 
